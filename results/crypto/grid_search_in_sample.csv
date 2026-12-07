@@ -1,0 +1,23 @@
+family,name,lookback_days,long_only,IS Sharpe,window_days,n_side
+carry,Carry 3d top/bottom 2,,,1.6552056641997734,3.0,2.0
+tsmom,TSMOM 7d long-only,7.0,True,1.4939063434087694,,
+tsmom,TSMOM 30d long-only,30.0,True,1.4770776477466547,,
+tsmom,TSMOM 14d long-only,14.0,True,1.4290623026096247,,
+carry,Carry 14d top/bottom 3,,,1.2795123034899283,14.0,3.0
+carry,Carry 14d top/bottom 4,,,1.2289184443413446,14.0,4.0
+tsmom,TSMOM 30d L/S,30.0,False,1.216277714880628,,
+carry,Carry 3d top/bottom 3,,,1.1967282791696603,3.0,3.0
+tsmom,TSMOM 7d L/S,7.0,False,1.1760266417692087,,
+tsmom,TSMOM 14d L/S,14.0,False,1.1628994531119268,,
+tsmom,TSMOM 60d long-only,60.0,True,1.12864273682906,,
+carry,Carry 7d top/bottom 4,,,1.0731324378655922,7.0,4.0
+carry,Carry 3d top/bottom 4,,,0.9629282297500934,3.0,4.0
+carry,Carry 7d top/bottom 3,,,0.899068175861888,7.0,3.0
+tsmom,TSMOM 90d long-only,90.0,True,0.8810161121377107,,
+tsmom,TSMOM 60d L/S,60.0,False,0.7305245930747065,,
+carry,Carry 1d top/bottom 2,,,0.5479440392762188,1.0,2.0
+carry,Carry 1d top/bottom 4,,,0.5243237071297163,1.0,4.0
+carry,Carry 7d top/bottom 2,,,0.4012879701135259,7.0,2.0
+tsmom,TSMOM 90d L/S,90.0,False,0.26262578488775135,,
+carry,Carry 14d top/bottom 2,,,0.13474759307957782,14.0,2.0
+carry,Carry 1d top/bottom 3,,,-0.06468855598678937,1.0,3.0
